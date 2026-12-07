@@ -3,9 +3,9 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 64],
 	"textures": {
-		"0": "pickleuwuwu:item/hats/fish_helmet_4/visor",
-		"1": "pickleuwuwu:item/hats/fish_helmet_4/helmet",
-		"particle": "pickleuwuwu:item/hats/fish_helmet_4/visor"
+		"0": "pickleuwuwu:item/hats/fih_helmet_4/visor",
+		"1": "pickleuwuwu:item/hats/fih_helmet_4/helmet",
+		"particle": "pickleuwuwu:item/hats/fih_helmet_4/visor"
 	},
 	"elements": [
 		{
