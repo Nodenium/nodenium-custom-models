@@ -1,7 +1,7 @@
 {
   "pack": {
-    "description": "§f⏵§9§l Nodenium Resources§7 §r\n§7[v1.0.13]",
-    "min_format": 84,
+    "description": "§f⏵§9§l Nodenium Resources§7 §r\n§7[v1.1.16]",
+    "min_format": 97,
     "max_format": 107
   }
 }
